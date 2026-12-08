@@ -1,8 +1,10 @@
-const CACHE_NAME = 'documeet-v7';
+const CACHE_NAME = 'documeet-v8';
 const urlsToCache = [
   './',
   './index.html',
+  './styles.css',
   './script.js',
+  './icon-192.png',
   './libs/pdf-lib.min.js'
 ];
 

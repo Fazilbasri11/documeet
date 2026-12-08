@@ -1,0 +1,4 @@
+bot/node_modules/
+bot/.env
+bot/tmp/
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "name": "documeet-telegram-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram untuk membuat undangan rapat PDF DocuMeet tanpa membuka Apps Script",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "docxtemplater": "^3.44.0",
+    "dotenv": "^16.4.5",
+    "pizzip": "^3.1.4",
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
